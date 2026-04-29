@@ -14,6 +14,11 @@ Currently looking for an apprenticeship to keep learning and contribute to real 
 
 ## 💻 Projects — 42 Curriculum
 
+### Full-stack
+| Project | Status | Description |
+|---|---|---|
+| ft_transcendence | 🔄 In progress | Full-stack web app — Pong game with real-time multiplayer, auth & more |
+
 ### C — Core projects
 | Project | Status | Description |
 |---|---|---|
@@ -43,11 +48,6 @@ Currently looking for an apprenticeship to keep learning and contribute to real 
 | Project | Status | Description |
 |---|---|---|
 | CPP Piscine (modules 00 → 09) | ✅ | OOP, inheritance, polymorphism, templates, STL |
-
-### Full-stack
-| Project | Status | Description |
-|---|---|---|
-| ft_transcendence | 🔄 In progress | Full-stack web app — Pong game with real-time multiplayer, auth & more |
 
 ---
 
