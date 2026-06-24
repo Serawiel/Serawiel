@@ -17,7 +17,7 @@ Currently looking for an apprenticeship to keep learning and contribute to real 
 ### Full-stack
 | Project | Status | Description |
 |---|---|---|
-| ft_transcendence | 🔄 In progress | Full-stack web app — Pong game with real-time multiplayer, auth & more |
+| ft_transcendence | ✅ | Full-stack web app — Pong game with real-time multiplayer, auth & more |
 
 ### C — Core projects
 | Project | Status | Description |
